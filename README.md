@@ -4,15 +4,14 @@
 
 ### ⚡ Accelerate Action Diffusion by 5× via Dynamic Test-time Pruning and Omnidirectional Feature Reusing
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)]()
-[![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)]()
+[![arXiv](https://img.shields.io/badge/arXiv-2605.13316-b31b1b.svg)](https://arxiv.org/abs/2605.13316)
 [![GitHub](https://img.shields.io/badge/GitHub-Code-black.svg)](https://github.com/ky-ji/Test-time-Sparsity)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CVPR 2026](https://img.shields.io/badge/CVPR-2026-purple.svg)](https://cvpr.thecvf.com/)
 
 **CVPR 2026**
 
-[Paper]() | [Code](https://github.com/ky-ji/Test-time-Sparsity)
+[Paper](https://arxiv.org/abs/2605.13316) | [Code](https://github.com/ky-ji/Test-time-Sparsity)
 
 <p align="center">
   <img src="TTSInfer/assets/inference.png" width="85%" alt="TTS Inference Pipeline"/>
@@ -181,6 +180,21 @@ python tts_accelerator/scripts/run_dp_with_tts.py \
 ```
 
 Edit `realworld-TTS/server/configs/server_config_local.py` to set checkpoint paths, device, scheduler type, and pruning ratio.
+
+---
+
+## Citation
+
+If you find this work useful for your research, please consider citing our paper:
+
+```bibtex
+@inproceedings{ji2026tts,
+  title={Test-time Sparsity for Extreme Fast Action Diffusion},
+  author={Ji, Kangye and Meng, Yuan and Zhou, Jianbo and Li, Ye and Tang, Chen and Wang, Zhi},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2026}
+}
+```
 
 ---
 
